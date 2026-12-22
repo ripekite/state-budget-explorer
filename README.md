@@ -1,4 +1,4 @@
-# Where your state's money goes
+# Where does your state's money go?
 
 **Live site: https://ripekite.github.io/state-budget-explorer/** · [हिंदी में देखें](https://ripekite.github.io/state-budget-explorer/?lang=hi)
 
