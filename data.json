@@ -1,0 +1,1955 @@
+[
+ {
+  "name": "Andhra Pradesh",
+  "pop": 53263,
+  "total": 236510.6,
+  "cr": {
+   "education": 31465.2,
+   "health": 15106.5,
+   "water": 4680.5,
+   "welfare": 41722.6,
+   "interest": 29481.2,
+   "farm": 10447.7,
+   "power": 14926.5,
+   "places": 27224.1,
+   "works": 13651.9,
+   "police": 7137.1,
+   "pension": 21696.4,
+   "other": 18971.0
+  },
+  "sub": {
+   "health": {
+    "med": 11265.6,
+    "fam": 3840.9
+   },
+   "welfare": {
+    "socsec": 3075.7,
+    "scst": 35874.3,
+    "nutrition": 1446.5,
+    "relief": 1326.2
+   },
+   "farm": {
+    "agri": 9742.2,
+    "irrig": 705.5
+   },
+   "places": {
+    "rural": 13363.3,
+    "urban": 6994.4,
+    "housing": 6866.4
+   },
+   "other": {
+    "admin": 7253.9,
+    "organs": 1423.3,
+    "tax": 1026.4,
+    "industry": 534.0,
+    "transport": 5164.5,
+    "local": 21.3,
+    "rest": 3547.7
+   }
+  },
+  "src": {
+   "gst": 31130.2,
+   "sales": 18475.2,
+   "excise": 15997.6,
+   "stamp": 9542.4,
+   "othertax": 10777.0,
+   "fees": 7432.1,
+   "central": 45710.7,
+   "grants": 34701.8,
+   "borrow": 62743.6
+  },
+  "literacy": 72.6,
+  "imr": 18,
+  "debt": 34.6
+ },
+ {
+  "name": "Arunachal Pradesh",
+  "pop": 1569,
+  "total": 29031.5,
+  "cr": {
+   "education": 3199.8,
+   "health": 1682.9,
+   "water": 1300.3,
+   "welfare": 1004.7,
+   "interest": 858.0,
+   "farm": 1956.7,
+   "power": 1678.2,
+   "places": 1737.7,
+   "works": 7401.5,
+   "police": 1215.7,
+   "pension": 1975.3,
+   "other": 5020.8
+  },
+  "sub": {
+   "health": {
+    "med": 1648.6,
+    "fam": 34.3
+   },
+   "welfare": {
+    "socsec": 469.5,
+    "scst": 0.0,
+    "nutrition": 40.0,
+    "relief": 495.2
+   },
+   "farm": {
+    "agri": 1557.4,
+    "irrig": 399.3
+   },
+   "places": {
+    "rural": 1398.0,
+    "urban": 241.6,
+    "housing": 98.0
+   },
+   "other": {
+    "admin": 1367.4,
+    "organs": 233.2,
+    "tax": 66.5,
+    "industry": 145.7,
+    "transport": 2360.7,
+    "local": 0.0,
+    "rest": 847.4
+   }
+  },
+  "src": {
+   "gst": 1923.4,
+   "sales": 515.8,
+   "excise": 211.3,
+   "stamp": 23.5,
+   "othertax": 123.6,
+   "fees": 900.9,
+   "central": 19845.2,
+   "grants": 3897.2,
+   "borrow": 1590.5
+  },
+  "literacy": 84.2,
+  "imr": 17,
+  "debt": 55.3
+ },
+ {
+  "name": "Assam",
+  "pop": 35908,
+  "total": 115671.6,
+  "cr": {
+   "education": 21991.3,
+   "health": 6692.3,
+   "water": 1826.0,
+   "welfare": 9027.5,
+   "interest": 8139.2,
+   "farm": 5240.9,
+   "power": 732.8,
+   "places": 10810.9,
+   "works": 18019.1,
+   "police": 5246.4,
+   "pension": 17654.2,
+   "other": 10290.8
+  },
+  "sub": {
+   "health": {
+    "med": 6285.1,
+    "fam": 407.2
+   },
+   "welfare": {
+    "socsec": 5946.0,
+    "scst": 1888.2,
+    "nutrition": 931.8,
+    "relief": 261.6
+   },
+   "farm": {
+    "agri": 4202.6,
+    "irrig": 1038.3
+   },
+   "places": {
+    "rural": 3711.2,
+    "urban": 2141.7,
+    "housing": 4958.0
+   },
+   "other": {
+    "admin": 2253.0,
+    "organs": 1085.8,
+    "tax": 969.3,
+    "industry": 560.2,
+    "transport": 1387.5,
+    "local": 333.2,
+    "rest": 3701.8
+   }
+  },
+  "src": {
+   "gst": 14653.6,
+   "sales": 7463.0,
+   "excise": 3038.7,
+   "stamp": 694.8,
+   "othertax": 2328.0,
+   "fees": 5902.9,
+   "central": 35330.6,
+   "grants": 22122.9,
+   "borrow": 24137.1
+  },
+  "literacy": 87.0,
+  "imr": 29,
+  "debt": 26.4
+ },
+ {
+  "name": "Bihar",
+  "pop": 127827,
+  "total": 229103.0,
+  "cr": {
+   "education": 43877.0,
+   "health": 13014.5,
+   "water": 8694.2,
+   "welfare": 13304.1,
+   "interest": 17605.8,
+   "farm": 6524.1,
+   "power": 13973.6,
+   "places": 27659.5,
+   "works": 32424.2,
+   "police": 10817.9,
+   "pension": 24290.9,
+   "other": 16917.1
+  },
+  "sub": {
+   "health": {
+    "med": 12021.2,
+    "fam": 993.3
+   },
+   "welfare": {
+    "socsec": 7472.0,
+    "scst": 975.1,
+    "nutrition": 1997.9,
+    "relief": 2859.1
+   },
+   "farm": {
+    "agri": 5018.0,
+    "irrig": 1506.1
+   },
+   "places": {
+    "rural": 18123.2,
+    "urban": 8788.4,
+    "housing": 747.9
+   },
+   "other": {
+    "admin": 4225.6,
+    "organs": 2141.0,
+    "tax": 1881.1,
+    "industry": 1734.8,
+    "transport": 6335.4,
+    "local": -0.1,
+    "rest": 599.4
+   }
+  },
+  "src": {
+   "gst": 27677.6,
+   "sales": 9370.9,
+   "excise": 1.1,
+   "stamp": 6347.6,
+   "othertax": 4963.4,
+   "fees": 5257.1,
+   "central": 113604.5,
+   "grants": 26125.0,
+   "borrow": 35755.8
+  },
+  "literacy": 74.3,
+  "imr": 23,
+  "debt": 38.7
+ },
+ {
+  "name": "Chhattisgarh",
+  "pop": 30380,
+  "total": 130471.4,
+  "cr": {
+   "education": 21333.9,
+   "health": 6907.4,
+   "water": 3673.0,
+   "welfare": 5869.3,
+   "interest": 6798.3,
+   "farm": 33700.6,
+   "power": 6545.2,
+   "places": 9916.0,
+   "works": 10608.0,
+   "police": 5172.6,
+   "pension": 9111.8,
+   "other": 10835.3
+  },
+  "sub": {
+   "health": {
+    "med": 6636.1,
+    "fam": 271.3
+   },
+   "welfare": {
+    "socsec": 4276.0,
+    "scst": 220.1,
+    "nutrition": 763.6,
+    "relief": 609.6
+   },
+   "farm": {
+    "agri": 33113.0,
+    "irrig": 587.7
+   },
+   "places": {
+    "rural": 4518.2,
+    "urban": 2011.8,
+    "housing": 3386.0
+   },
+   "other": {
+    "admin": 1945.6,
+    "organs": 1056.0,
+    "tax": 1730.0,
+    "industry": 1108.4,
+    "transport": 1783.3,
+    "local": 1297.6,
+    "rest": 1914.4
+   }
+  },
+  "src": {
+   "gst": 13793.3,
+   "sales": 6513.5,
+   "excise": 8430.4,
+   "stamp": 2494.2,
+   "othertax": 7554.9,
+   "fees": 15148.0,
+   "central": 38481.9,
+   "grants": 11092.1,
+   "borrow": 26963.2
+  },
+  "literacy": 78.5,
+  "imr": 36,
+  "debt": 27.3
+ },
+ {
+  "name": "Goa",
+  "pop": 1579,
+  "total": 20424.3,
+  "cr": {
+   "education": 3140.2,
+   "health": 1699.2,
+   "water": 928.0,
+   "welfare": 798.9,
+   "interest": 1889.3,
+   "farm": 674.9,
+   "power": 3410.4,
+   "places": 247.0,
+   "works": 2833.9,
+   "police": 734.1,
+   "pension": 2302.4,
+   "other": 1766.2
+  },
+  "sub": {
+   "health": {
+    "med": 1681.9,
+    "fam": 17.3
+   },
+   "welfare": {
+    "socsec": 705.2,
+    "scst": 55.4,
+    "nutrition": 23.6,
+    "relief": 14.7
+   },
+   "farm": {
+    "agri": 498.7,
+    "irrig": 176.2
+   },
+   "places": {
+    "rural": 147.2,
+    "urban": 81.3,
+    "housing": 18.5
+   },
+   "other": {
+    "admin": 505.8,
+    "organs": 232.2,
+    "tax": 114.9,
+    "industry": 78.8,
+    "transport": 339.4,
+    "local": 0.0,
+    "rest": 495.0
+   }
+  },
+  "src": {
+   "gst": 4057.2,
+   "sales": 1857.9,
+   "excise": 900.1,
+   "stamp": 1246.8,
+   "othertax": 664.1,
+   "fees": 4233.6,
+   "central": 4359.9,
+   "grants": 966.2,
+   "borrow": 2138.6
+  },
+  "literacy": 93.6,
+  "imr": 7,
+  "debt": 30.4
+ },
+ {
+  "name": "Gujarat",
+  "pop": 72009,
+  "total": 247631.6,
+  "cr": {
+   "education": 37821.0,
+   "health": 17054.3,
+   "water": 6358.1,
+   "welfare": 17400.8,
+   "interest": 27175.6,
+   "farm": 11205.3,
+   "power": 10853.6,
+   "places": 15102.0,
+   "works": 46290.9,
+   "police": 7070.9,
+   "pension": 24371.3,
+   "other": 26927.8
+  },
+  "sub": {
+   "health": {
+    "med": 12312.4,
+    "fam": 4741.9
+   },
+   "welfare": {
+    "socsec": 4744.4,
+    "scst": 5711.0,
+    "nutrition": 5198.7,
+    "relief": 1746.8
+   },
+   "farm": {
+    "agri": 8892.1,
+    "irrig": 2313.2
+   },
+   "places": {
+    "rural": 4656.6,
+    "urban": 7113.4,
+    "housing": 3331.9
+   },
+   "other": {
+    "admin": 2982.5,
+    "organs": 1935.7,
+    "tax": 1049.8,
+    "industry": 7530.1,
+    "transport": 5835.0,
+    "local": 555.3,
+    "rest": 7039.4
+   }
+  },
+  "src": {
+   "gst": 58009.9,
+   "sales": 33126.7,
+   "excise": 200.3,
+   "stamp": 15334.0,
+   "othertax": 27543.5,
+   "fees": 23707.8,
+   "central": 39283.6,
+   "grants": 25557.0,
+   "borrow": 24868.9
+  },
+  "literacy": 84.6,
+  "imr": 19,
+  "debt": 18.3
+ },
+ {
+  "name": "Haryana",
+  "pop": 30421,
+  "total": 133171.9,
+  "cr": {
+   "education": 17489.9,
+   "health": 8006.4,
+   "water": 4624.2,
+   "welfare": 13233.2,
+   "interest": 21605.0,
+   "farm": 7524.7,
+   "power": 7953.1,
+   "places": 7377.0,
+   "works": 15467.5,
+   "police": 5804.3,
+   "pension": 13496.7,
+   "other": 10589.9
+  },
+  "sub": {
+   "health": {
+    "med": 7708.1,
+    "fam": 298.3
+   },
+   "welfare": {
+    "socsec": 11438.2,
+    "scst": 626.1,
+    "nutrition": 402.6,
+    "relief": 766.3
+   },
+   "farm": {
+    "agri": 4909.7,
+    "irrig": 2615.0
+   },
+   "places": {
+    "rural": 3658.1,
+    "urban": 3300.2,
+    "housing": 418.7
+   },
+   "other": {
+    "admin": 1766.3,
+    "organs": 1663.0,
+    "tax": 762.1,
+    "industry": 797.3,
+    "transport": 3929.2,
+    "local": 0.0,
+    "rest": 1672.1
+   }
+  },
+  "src": {
+   "gst": 33960.0,
+   "sales": 11330.6,
+   "excise": 11326.5,
+   "stamp": 10529.3,
+   "othertax": 5364.8,
+   "fees": 8103.0,
+   "central": 12345.4,
+   "grants": 8355.4,
+   "borrow": 31857.1
+  },
+  "literacy": 84.8,
+  "imr": 24,
+  "debt": 31.3
+ },
+ {
+  "name": "Himachal Pradesh",
+  "pop": 7490,
+  "total": 50468.4,
+  "cr": {
+   "education": 8417.5,
+   "health": 3201.4,
+   "water": 2326.6,
+   "welfare": 3460.7,
+   "interest": 5648.4,
+   "farm": 2995.1,
+   "power": 1151.4,
+   "places": 2417.8,
+   "works": 4100.7,
+   "police": 1515.3,
+   "pension": 10055.8,
+   "other": 5177.8
+  },
+  "sub": {
+   "health": {
+    "med": 2724.5,
+    "fam": 476.9
+   },
+   "welfare": {
+    "socsec": 2063.6,
+    "scst": 53.2,
+    "nutrition": 60.5,
+    "relief": 1283.5
+   },
+   "farm": {
+    "agri": 2545.3,
+    "irrig": 449.7
+   },
+   "places": {
+    "rural": 1282.5,
+    "urban": 964.0,
+    "housing": 171.2
+   },
+   "other": {
+    "admin": 1104.7,
+    "organs": 424.7,
+    "tax": 373.9,
+    "industry": 195.3,
+    "transport": 2453.1,
+    "local": 0.0,
+    "rest": 626.0
+   }
+  },
+  "src": {
+   "gst": 5339.9,
+   "sales": 1753.7,
+   "excise": 2692.3,
+   "stamp": 440.4,
+   "othertax": 1609.0,
+   "fees": 3020.9,
+   "central": 9374.7,
+   "grants": 14942.1,
+   "borrow": 11295.4
+  },
+  "literacy": 88.8,
+  "imr": 11,
+  "debt": 44.8
+ },
+ {
+  "name": "Jharkhand",
+  "pop": 39756,
+  "total": 101537.2,
+  "cr": {
+   "education": 12618.4,
+   "health": 5526.0,
+   "water": 3765.0,
+   "welfare": 9212.2,
+   "interest": 6839.0,
+   "farm": 3236.3,
+   "power": 9549.3,
+   "places": 8006.2,
+   "works": 19951.4,
+   "police": 6154.5,
+   "pension": 9014.5,
+   "other": 7664.5
+  },
+  "sub": {
+   "health": {
+    "med": 5520.5,
+    "fam": 5.5
+   },
+   "welfare": {
+    "socsec": 5481.9,
+    "scst": 2032.4,
+    "nutrition": 685.3,
+    "relief": 1012.6
+   },
+   "farm": {
+    "agri": 2839.4,
+    "irrig": 396.9
+   },
+   "places": {
+    "rural": 6721.6,
+    "urban": 1231.5,
+    "housing": 53.0
+   },
+   "other": {
+    "admin": 1324.5,
+    "organs": 1129.7,
+    "tax": 587.8,
+    "industry": 329.3,
+    "transport": 597.8,
+    "local": 0.0,
+    "rest": 3695.4
+   }
+  },
+  "src": {
+   "gst": 12347.7,
+   "sales": 6948.9,
+   "excise": 2376.1,
+   "stamp": 1467.7,
+   "othertax": 4864.3,
+   "fees": 13425.1,
+   "central": 37352.4,
+   "grants": 9146.3,
+   "borrow": 13608.7
+  },
+  "literacy": 76.7,
+  "imr": 27,
+  "debt": 27.2
+ },
+ {
+  "name": "Karnataka",
+  "pop": 67939,
+  "total": 299207.3,
+  "cr": {
+   "education": 33775.6,
+   "health": 13351.6,
+   "water": 7288.9,
+   "welfare": 42758.9,
+   "interest": 30826.3,
+   "farm": 20124.2,
+   "power": 23795.2,
+   "places": 13987.6,
+   "works": 47635.3,
+   "police": 8478.5,
+   "pension": 24859.4,
+   "other": 32325.8
+  },
+  "sub": {
+   "health": {
+    "med": 12339.6,
+    "fam": 1012.0
+   },
+   "welfare": {
+    "socsec": 30018.3,
+    "scst": 8850.9,
+    "nutrition": 2658.4,
+    "relief": 1231.3
+   },
+   "farm": {
+    "agri": 18269.3,
+    "irrig": 1854.9
+   },
+   "places": {
+    "rural": 9759.8,
+    "urban": 1873.9,
+    "housing": 2353.8
+   },
+   "other": {
+    "admin": 3303.0,
+    "organs": 3033.8,
+    "tax": 2861.2,
+    "industry": 1486.3,
+    "transport": 6362.2,
+    "local": 6229.1,
+    "rest": 9050.2
+   }
+  },
+  "src": {
+   "gst": 71041.5,
+   "sales": 20810.9,
+   "excise": 34629.0,
+   "stamp": 20146.7,
+   "othertax": 16877.0,
+   "fees": 13117.4,
+   "central": 41192.6,
+   "grants": 15527.8,
+   "borrow": 65864.4
+  },
+  "literacy": 82.7,
+  "imr": 15,
+  "debt": 25.3
+ },
+ {
+  "name": "Kerala",
+  "pop": 35860,
+  "total": 159506.5,
+  "cr": {
+   "education": 22395.7,
+   "health": 9577.0,
+   "water": 1469.8,
+   "welfare": 10964.8,
+   "interest": 26986.2,
+   "farm": 6523.6,
+   "power": 838.6,
+   "places": 2665.5,
+   "works": 14501.6,
+   "police": 4323.9,
+   "pension": 25644.2,
+   "other": 33615.4
+  },
+  "sub": {
+   "health": {
+    "med": 9006.0,
+    "fam": 571.0
+   },
+   "welfare": {
+    "socsec": 7940.2,
+    "scst": 2492.0,
+    "nutrition": 0.7,
+    "relief": 531.9
+   },
+   "farm": {
+    "agri": 5927.5,
+    "irrig": 596.1
+   },
+   "places": {
+    "rural": 1513.9,
+    "urban": 1059.7,
+    "housing": 91.9
+   },
+   "other": {
+    "admin": 2590.9,
+    "organs": 1483.4,
+    "tax": 2294.8,
+    "industry": 489.7,
+    "transport": 1138.3,
+    "local": 9021.1,
+    "rest": 16597.2
+   }
+  },
+  "src": {
+   "gst": 30563.6,
+   "sales": 27690.4,
+   "excise": 2944.0,
+   "stamp": 5694.9,
+   "othertax": 7436.1,
+   "fees": 16346.0,
+   "central": 21742.9,
+   "grants": 12068.3,
+   "borrow": 35020.4
+  },
+  "literacy": 95.3,
+  "imr": 8,
+  "debt": 36.3
+ },
+ {
+  "name": "Madhya Pradesh",
+  "pop": 87180,
+  "total": 278886.4,
+  "cr": {
+   "education": 40614.1,
+   "health": 16310.1,
+   "water": 11759.8,
+   "welfare": 32144.7,
+   "interest": 23098.4,
+   "farm": 14508.8,
+   "power": 26849.7,
+   "places": 16739.9,
+   "works": 40307.7,
+   "police": 7834.7,
+   "pension": 21965.7,
+   "other": 26752.7
+  },
+  "sub": {
+   "health": {
+    "med": 15656.4,
+    "fam": 653.7
+   },
+   "welfare": {
+    "socsec": 24088.5,
+    "scst": 4441.9,
+    "nutrition": 909.5,
+    "relief": 2704.9
+   },
+   "farm": {
+    "agri": 13035.1,
+    "irrig": 1473.7
+   },
+   "places": {
+    "rural": 9796.2,
+    "urban": 3426.4,
+    "housing": 3517.3
+   },
+   "other": {
+    "admin": 2878.8,
+    "organs": 2675.9,
+    "tax": 4299.1,
+    "industry": 3838.9,
+    "transport": 1765.2,
+    "local": 8516.9,
+    "rest": 2778.1
+   }
+  },
+  "src": {
+   "gst": 37791.0,
+   "sales": 17862.7,
+   "excise": 13523.7,
+   "stamp": 10331.2,
+   "othertax": 11215.3,
+   "fees": 19925.8,
+   "central": 88665.3,
+   "grants": 34711.0,
+   "borrow": 44860.4
+  },
+  "literacy": 75.2,
+  "imr": 35,
+  "debt": 30.1
+ },
+ {
+  "name": "Maharashtra",
+  "pop": 126954,
+  "total": 521898.0,
+  "cr": {
+   "education": 92293.9,
+   "health": 24139.4,
+   "water": 8532.3,
+   "welfare": 45773.7,
+   "interest": 45651.9,
+   "farm": 33403.4,
+   "power": 13485.1,
+   "places": 35912.6,
+   "works": 72940.5,
+   "police": 20957.8,
+   "pension": 42629.2,
+   "other": 86178.2
+  },
+  "sub": {
+   "health": {
+    "med": 22686.4,
+    "fam": 1453.0
+   },
+   "welfare": {
+    "socsec": 10889.7,
+    "scst": 22871.5,
+    "nutrition": 4637.2,
+    "relief": 7375.3
+   },
+   "farm": {
+    "agri": 31015.4,
+    "irrig": 2388.0
+   },
+   "places": {
+    "rural": 14923.8,
+    "urban": 15832.7,
+    "housing": 5156.1
+   },
+   "other": {
+    "admin": 14929.7,
+    "organs": 5413.5,
+    "tax": 6897.5,
+    "industry": 7304.2,
+    "transport": 10647.6,
+    "local": 31888.7,
+    "rest": 9097.1
+   }
+  },
+  "src": {
+   "gst": 141978.6,
+   "sales": 53380.5,
+   "excise": 23322.3,
+   "stamp": 50824.5,
+   "othertax": 32837.5,
+   "fees": 20857.9,
+   "central": 71349.8,
+   "grants": 36045.4,
+   "borrow": 91301.5
+  },
+  "literacy": 87.3,
+  "imr": 13,
+  "debt": 18.5
+ },
+ {
+  "name": "Manipur",
+  "pop": 3238,
+  "total": 16570.6,
+  "cr": {
+   "education": 2428.2,
+   "health": 938.2,
+   "water": 790.2,
+   "welfare": 535.9,
+   "interest": 976.6,
+   "farm": 452.6,
+   "power": 425.0,
+   "places": 999.0,
+   "works": 1984.6,
+   "police": 2790.9,
+   "pension": 2576.2,
+   "other": 1673.1
+  },
+  "sub": {
+   "health": {
+    "med": 916.7,
+    "fam": 21.5
+   },
+   "welfare": {
+    "socsec": 348.7,
+    "scst": 127.4,
+    "nutrition": 54.8,
+    "relief": 5.0
+   },
+   "farm": {
+    "agri": 398.0,
+    "irrig": 54.6
+   },
+   "places": {
+    "rural": 882.6,
+    "urban": 109.4,
+    "housing": 7.1
+   },
+   "other": {
+    "admin": 342.9,
+    "organs": 473.5,
+    "tax": 61.5,
+    "industry": 64.2,
+    "transport": 82.5,
+    "local": 491.0,
+    "rest": 157.6
+   }
+  },
+  "src": {
+   "gst": 1098.8,
+   "sales": 24.9,
+   "excise": 20.4,
+   "stamp": 6.9,
+   "othertax": 82.5,
+   "fees": 209.6,
+   "central": 8077.2,
+   "grants": 5186.0,
+   "borrow": 1864.4
+  },
+  "literacy": 92.0,
+  "imr": 2,
+  "debt": 40.4
+ },
+ {
+  "name": "Meghalaya",
+  "pop": 3364,
+  "total": 21154.1,
+  "cr": {
+   "education": 3265.0,
+   "health": 1644.5,
+   "water": 684.7,
+   "welfare": 577.0,
+   "interest": 1138.1,
+   "farm": 945.7,
+   "power": 283.7,
+   "places": 2756.7,
+   "works": 4023.0,
+   "police": 1107.5,
+   "pension": 1789.9,
+   "other": 2938.3
+  },
+  "sub": {
+   "health": {
+    "med": 1570.1,
+    "fam": 74.4
+   },
+   "welfare": {
+    "socsec": 378.0,
+    "scst": 0.2,
+    "nutrition": 164.5,
+    "relief": 34.3
+   },
+   "farm": {
+    "agri": 875.1,
+    "irrig": 70.6
+   },
+   "places": {
+    "rural": 2453.0,
+    "urban": 148.1,
+    "housing": 155.6
+   },
+   "other": {
+    "admin": 786.6,
+    "organs": 420.5,
+    "tax": 145.2,
+    "industry": 226.9,
+    "transport": 426.0,
+    "local": 0.0,
+    "rest": 933.1
+   }
+  },
+  "src": {
+   "gst": 1723.1,
+   "sales": 836.9,
+   "excise": 458.2,
+   "stamp": 26.3,
+   "othertax": 172.0,
+   "fees": 523.2,
+   "central": 8663.2,
+   "grants": 5574.9,
+   "borrow": 3176.2
+  },
+  "literacy": 94.2,
+  "imr": 31,
+  "debt": 43.2
+ },
+ {
+  "name": "Mizoram",
+  "pop": 1244,
+  "total": 12115.7,
+  "cr": {
+   "education": 1730.6,
+   "health": 643.5,
+   "water": 389.0,
+   "welfare": 772.5,
+   "interest": 581.9,
+   "farm": 618.4,
+   "power": 775.4,
+   "places": 1047.5,
+   "works": 1084.3,
+   "police": 712.8,
+   "pension": 1994.7,
+   "other": 1765.0
+  },
+  "sub": {
+   "health": {
+    "med": 640.5,
+    "fam": 3.0
+   },
+   "welfare": {
+    "socsec": 207.6,
+    "scst": 573.1,
+    "nutrition": 3.8,
+    "relief": -12.0
+   },
+   "farm": {
+    "agri": 603.5,
+    "irrig": 14.9
+   },
+   "places": {
+    "rural": 223.2,
+    "urban": 680.8,
+    "housing": 143.5
+   },
+   "other": {
+    "admin": 615.4,
+    "organs": 199.2,
+    "tax": 114.8,
+    "industry": 71.6,
+    "transport": 530.0,
+    "local": 0.0,
+    "rest": 234.0
+   }
+  },
+  "src": {
+   "gst": 969.1,
+   "sales": 125.9,
+   "excise": 2.6,
+   "stamp": 16.8,
+   "othertax": 81.2,
+   "fees": 1084.9,
+   "central": 5647.5,
+   "grants": 3486.1,
+   "borrow": 701.6
+  },
+  "literacy": 98.2,
+  "imr": 12,
+  "debt": 36.7
+ },
+ {
+  "name": "Nagaland",
+  "pop": 2243,
+  "total": 17942.6,
+  "cr": {
+   "education": 2457.9,
+   "health": 877.2,
+   "water": 205.7,
+   "welfare": 598.7,
+   "interest": 1068.4,
+   "farm": 957.8,
+   "power": 778.6,
+   "places": 1158.4,
+   "works": 2729.1,
+   "police": 1827.7,
+   "pension": 3101.9,
+   "other": 2181.3
+  },
+  "sub": {
+   "health": {
+    "med": 832.0,
+    "fam": 45.2
+   },
+   "welfare": {
+    "socsec": 326.4,
+    "scst": 40.6,
+    "nutrition": 159.3,
+    "relief": 72.4
+   },
+   "farm": {
+    "agri": 920.3,
+    "irrig": 37.4
+   },
+   "places": {
+    "rural": 691.8,
+    "urban": 81.8,
+    "housing": 384.8
+   },
+   "other": {
+    "admin": 944.8,
+    "organs": 166.4,
+    "tax": 97.2,
+    "industry": 172.9,
+    "transport": 484.0,
+    "local": 0.0,
+    "rest": 315.9
+   }
+  },
+  "src": {
+   "gst": 1063.0,
+   "sales": 266.0,
+   "excise": 4.6,
+   "stamp": 4.2,
+   "othertax": 260.3,
+   "fees": 677.9,
+   "central": 6426.8,
+   "grants": 7452.4,
+   "borrow": 1787.5
+  },
+  "literacy": 95.7,
+  "imr": 12,
+  "debt": 49.3
+ },
+ {
+  "name": "Odisha",
+  "pop": 44366,
+  "total": 194895.3,
+  "cr": {
+   "education": 27344.9,
+   "health": 15913.6,
+   "water": 5505.4,
+   "welfare": 15612.2,
+   "interest": 5181.1,
+   "farm": 17024.3,
+   "power": 141.5,
+   "places": 19182.4,
+   "works": 39405.6,
+   "police": 4498.3,
+   "pension": 20107.5,
+   "other": 24978.5
+  },
+  "sub": {
+   "health": {
+    "med": 15300.8,
+    "fam": 612.8
+   },
+   "welfare": {
+    "socsec": 8387.4,
+    "scst": 3246.3,
+    "nutrition": 1110.1,
+    "relief": 2868.4
+   },
+   "farm": {
+    "agri": 13678.7,
+    "irrig": 3345.7
+   },
+   "places": {
+    "rural": 14748.5,
+    "urban": 3978.7,
+    "housing": 455.2
+   },
+   "other": {
+    "admin": 3789.1,
+    "organs": 1333.0,
+    "tax": 1519.7,
+    "industry": 1988.5,
+    "transport": 4192.3,
+    "local": 1549.7,
+    "rest": 10606.2
+   }
+  },
+  "src": {
+   "gst": 23895.7,
+   "sales": 12714.4,
+   "excise": 7215.3,
+   "stamp": 2126.7,
+   "othertax": 8475.0,
+   "fees": 53011.0,
+   "central": 51143.7,
+   "grants": 21011.5,
+   "borrow": 15302.0
+  },
+  "literacy": 79.0,
+  "imr": 28,
+  "debt": 19.7
+ },
+ {
+  "name": "Punjab",
+  "pop": 30845,
+  "total": 122346.0,
+  "cr": {
+   "education": 15689.4,
+   "health": 5009.7,
+   "water": 1239.7,
+   "welfare": 9776.3,
+   "interest": 22551.9,
+   "farm": 13188.6,
+   "power": 6818.3,
+   "places": 1051.5,
+   "works": 3831.3,
+   "police": 8001.8,
+   "pension": 20090.3,
+   "other": 15097.3
+  },
+  "sub": {
+   "health": {
+    "med": 4718.8,
+    "fam": 290.9
+   },
+   "welfare": {
+    "socsec": 7436.8,
+    "scst": 1062.6,
+    "nutrition": 192.6,
+    "relief": 1084.3
+   },
+   "farm": {
+    "agri": 12092.9,
+    "irrig": 1095.7
+   },
+   "places": {
+    "rural": 605.9,
+    "urban": 111.3,
+    "housing": 334.3
+   },
+   "other": {
+    "admin": 2223.5,
+    "organs": 1652.6,
+    "tax": 537.2,
+    "industry": 2937.5,
+    "transport": 631.2,
+    "local": 3296.1,
+    "rest": 3819.2
+   }
+  },
+  "src": {
+   "gst": 20925.0,
+   "sales": 6500.5,
+   "excise": 9232.8,
+   "stamp": 4359.0,
+   "othertax": 6234.8,
+   "fees": 7233.6,
+   "central": 20409.9,
+   "grants": 14296.4,
+   "borrow": 33153.9
+  },
+  "literacy": 83.4,
+  "imr": 16,
+  "debt": 46.5
+ },
+ {
+  "name": "Rajasthan",
+  "pop": 81534,
+  "total": 269274.8,
+  "cr": {
+   "education": 51320.0,
+   "health": 21272.9,
+   "water": 7819.5,
+   "welfare": 19724.7,
+   "interest": 34127.8,
+   "farm": 13289.4,
+   "power": 27040.4,
+   "places": 18920.6,
+   "works": 19822.2,
+   "police": 8438.1,
+   "pension": 27203.2,
+   "other": 20295.9
+  },
+  "sub": {
+   "health": {
+    "med": 16934.3,
+    "fam": 4338.6
+   },
+   "welfare": {
+    "socsec": 13298.2,
+    "scst": 1509.6,
+    "nutrition": 2533.0,
+    "relief": 2383.9
+   },
+   "farm": {
+    "agri": 10945.7,
+    "irrig": 2343.7
+   },
+   "places": {
+    "rural": 12014.1,
+    "urban": 6842.9,
+    "housing": 63.5
+   },
+   "other": {
+    "admin": 2052.7,
+    "organs": 2385.3,
+    "tax": 2552.9,
+    "industry": 555.1,
+    "transport": 5359.4,
+    "local": 0.1,
+    "rest": 7390.5
+   }
+  },
+  "src": {
+   "gst": 38016.0,
+   "sales": 23473.2,
+   "excise": 13224.8,
+   "stamp": 9181.5,
+   "othertax": 10190.5,
+   "fees": 18679.6,
+   "central": 68063.2,
+   "grants": 22447.5,
+   "borrow": 65998.5
+  },
+  "literacy": 75.8,
+  "imr": 28,
+  "debt": 37.4
+ },
+ {
+  "name": "Sikkim",
+  "pop": 692,
+  "total": 10881.8,
+  "cr": {
+   "education": 1864.7,
+   "health": 733.5,
+   "water": 242.6,
+   "welfare": 482.3,
+   "interest": 823.6,
+   "farm": 699.5,
+   "power": 423.9,
+   "places": 528.7,
+   "works": 1909.5,
+   "police": 528.6,
+   "pension": 1301.1,
+   "other": 1343.8
+  },
+  "sub": {
+   "health": {
+    "med": 713.4,
+    "fam": 20.1
+   },
+   "welfare": {
+    "socsec": 189.3,
+    "scst": 98.2,
+    "nutrition": 37.0,
+    "relief": 157.8
+   },
+   "farm": {
+    "agri": 659.5,
+    "irrig": 40.0
+   },
+   "places": {
+    "rural": 277.2,
+    "urban": 57.9,
+    "housing": 193.5
+   },
+   "other": {
+    "admin": 309.0,
+    "organs": 188.5,
+    "tax": 89.7,
+    "industry": 72.8,
+    "transport": 378.8,
+    "local": 95.9,
+    "rest": 209.3
+   }
+  },
+  "src": {
+   "gst": 965.7,
+   "sales": 238.2,
+   "excise": 372.2,
+   "stamp": 38.7,
+   "othertax": 133.3,
+   "fees": 874.4,
+   "central": 4285.4,
+   "grants": 1443.3,
+   "borrow": 2530.4
+  },
+  "literacy": 84.7,
+  "imr": 7,
+  "debt": 32.5
+ },
+ {
+  "name": "Tamil Nadu",
+  "pop": 76993,
+  "total": 359063.1,
+  "cr": {
+   "education": 47096.6,
+   "health": 17773.0,
+   "water": 4992.5,
+   "welfare": 32208.2,
+   "interest": 53565.7,
+   "farm": 22519.3,
+   "power": 24037.2,
+   "places": 10721.4,
+   "works": 42753.2,
+   "police": 10299.9,
+   "pension": 37696.8,
+   "other": 55399.3
+  },
+  "sub": {
+   "health": {
+    "med": 14217.0,
+    "fam": 3556.0
+   },
+   "welfare": {
+    "socsec": 20896.8,
+    "scst": 4262.2,
+    "nutrition": 4871.6,
+    "relief": 2177.7
+   },
+   "farm": {
+    "agri": 19658.6,
+    "irrig": 2860.8
+   },
+   "places": {
+    "rural": 6763.3,
+    "urban": 1346.4,
+    "housing": 2611.6
+   },
+   "other": {
+    "admin": 4946.9,
+    "organs": 2470.1,
+    "tax": 1794.0,
+    "industry": 3299.9,
+    "transport": 3303.5,
+    "local": 23563.7,
+    "rest": 16021.3
+   }
+  },
+  "src": {
+   "gst": 61960.3,
+   "sales": 60199.8,
+   "excise": 10774.3,
+   "stamp": 19013.4,
+   "othertax": 15330.7,
+   "fees": 25903.8,
+   "central": 46072.3,
+   "grants": 25342.2,
+   "borrow": 94466.4
+  },
+  "literacy": 85.5,
+  "imr": 11,
+  "debt": 31.0
+ },
+ {
+  "name": "Telangana",
+  "pop": 38181,
+  "total": 219292.5,
+  "cr": {
+   "education": 19728.4,
+   "health": 9533.6,
+   "water": 7792.9,
+   "welfare": 25380.0,
+   "interest": 24347.2,
+   "farm": 30060.3,
+   "power": 15944.8,
+   "places": 8512.0,
+   "works": 42206.1,
+   "police": 8940.4,
+   "pension": 16841.5,
+   "other": 10005.4
+  },
+  "sub": {
+   "health": {
+    "med": 7371.6,
+    "fam": 2162.0
+   },
+   "welfare": {
+    "socsec": 13250.7,
+    "scst": 9672.2,
+    "nutrition": 1677.4,
+    "relief": 779.7
+   },
+   "farm": {
+    "agri": 29558.8,
+    "irrig": 501.4
+   },
+   "places": {
+    "rural": 4733.0,
+    "urban": 3366.3,
+    "housing": 412.7
+   },
+   "other": {
+    "admin": 2350.9,
+    "organs": 2035.3,
+    "tax": 1129.6,
+    "industry": 415.2,
+    "transport": 2478.1,
+    "local": 0.0,
+    "rest": 1596.3
+   }
+  },
+  "src": {
+   "gst": 39295.0,
+   "sales": 29989.5,
+   "excise": 20298.9,
+   "stamp": 14295.6,
+   "othertax": 7919.1,
+   "fees": 23819.5,
+   "central": 23742.0,
+   "grants": 9933.7,
+   "borrow": 49999.1
+  },
+  "literacy": 76.9,
+  "imr": 17,
+  "debt": 27.0
+ },
+ {
+  "name": "Tripura",
+  "pop": 4165,
+  "total": 21176.5,
+  "cr": {
+   "education": 2691.4,
+   "health": 1236.5,
+   "water": 421.7,
+   "welfare": 1904.1,
+   "interest": 1333.4,
+   "farm": 937.6,
+   "power": 99.4,
+   "places": 2807.1,
+   "works": 2401.7,
+   "police": 1816.2,
+   "pension": 3065.4,
+   "other": 2462.0
+  },
+  "sub": {
+   "health": {
+    "med": 931.5,
+    "fam": 305.0
+   },
+   "welfare": {
+    "socsec": 1168.2,
+    "scst": 571.0,
+    "nutrition": 81.0,
+    "relief": 83.9
+   },
+   "farm": {
+    "agri": 867.6,
+    "irrig": 70.1
+   },
+   "places": {
+    "rural": 1139.4,
+    "urban": 298.4,
+    "housing": 1369.3
+   },
+   "other": {
+    "admin": 799.9,
+    "organs": 311.7,
+    "tax": 88.8,
+    "industry": 89.6,
+    "transport": 367.3,
+    "local": 439.4,
+    "rest": 365.3
+   }
+  },
+  "src": {
+   "gst": 1589.8,
+   "sales": 541.1,
+   "excise": 417.0,
+   "stamp": 115.1,
+   "othertax": 249.7,
+   "fees": 420.5,
+   "central": 8371.5,
+   "grants": 8833.3,
+   "borrow": 638.5
+  },
+  "literacy": 93.7,
+  "imr": 12,
+  "debt": 28.6
+ },
+ {
+  "name": "Uttar Pradesh",
+  "pop": 237082,
+  "total": 548358.2,
+  "cr": {
+   "education": 72924.9,
+   "health": 28911.1,
+   "water": 20241.4,
+   "welfare": 29008.5,
+   "interest": 47277.3,
+   "farm": 21338.2,
+   "power": 33563.3,
+   "places": 45878.4,
+   "works": 91407.9,
+   "police": 25314.8,
+   "pension": 62457.1,
+   "other": 70035.3
+  },
+  "sub": {
+   "health": {
+    "med": 19098.4,
+    "fam": 9812.7
+   },
+   "welfare": {
+    "socsec": 21833.2,
+    "scst": 4071.3,
+    "nutrition": 0.0,
+    "relief": 3104.0
+   },
+   "farm": {
+    "agri": 11436.4,
+    "irrig": 9901.8
+   },
+   "places": {
+    "rural": 22022.4,
+    "urban": 23330.9,
+    "housing": 525.1
+   },
+   "other": {
+    "admin": 8210.2,
+    "organs": 5904.9,
+    "tax": 4666.1,
+    "industry": 11252.0,
+    "transport": 10472.0,
+    "local": 23713.1,
+    "rest": 5817.1
+   }
+  },
+  "src": {
+   "gst": 75146.6,
+   "sales": 31125.8,
+   "excise": 45570.7,
+   "stamp": 26961.2,
+   "othertax": 14325.0,
+   "fees": 14249.5,
+   "central": 202619.7,
+   "grants": 55802.6,
+   "borrow": 82557.0
+  },
+  "literacy": 78.2,
+  "imr": 35,
+  "debt": 30.9
+ },
+ {
+  "name": "Uttarakhand",
+  "pop": 11706,
+  "total": 58379.8,
+  "cr": {
+   "education": 10258.6,
+   "health": 4596.6,
+   "water": 1731.2,
+   "welfare": 4354.3,
+   "interest": 5192.5,
+   "farm": 3321.7,
+   "power": 37.5,
+   "places": 2882.9,
+   "works": 8865.8,
+   "police": 2264.9,
+   "pension": 7597.5,
+   "other": 7276.3
+  },
+  "sub": {
+   "health": {
+    "med": 4421.4,
+    "fam": 175.2
+   },
+   "welfare": {
+    "socsec": 2810.8,
+    "scst": 173.9,
+    "nutrition": 0.0,
+    "relief": 1369.6
+   },
+   "farm": {
+    "agri": 2795.0,
+    "irrig": 526.7
+   },
+   "places": {
+    "rural": 2455.5,
+    "urban": 417.7,
+    "housing": 9.7
+   },
+   "other": {
+    "admin": 1520.1,
+    "organs": 577.6,
+    "tax": 447.9,
+    "industry": 263.2,
+    "transport": 1065.7,
+    "local": 2557.4,
+    "rest": 844.3
+   }
+  },
+  "src": {
+   "gst": 8297.1,
+   "sales": 2519.3,
+   "excise": 4040.6,
+   "stamp": 2432.0,
+   "othertax": 1956.1,
+   "fees": 4418.1,
+   "central": 12627.8,
+   "grants": 14324.2,
+   "borrow": 7764.8
+  },
+  "literacy": 83.8,
+  "imr": 19,
+  "debt": 25.9
+ },
+ {
+  "name": "West Bengal",
+  "pop": 99363,
+  "total": 255716.7,
+  "cr": {
+   "education": 39153.1,
+   "health": 17226.5,
+   "water": 8040.3,
+   "welfare": 35868.2,
+   "interest": 42620.9,
+   "farm": 17836.0,
+   "power": 2887.5,
+   "places": 22639.5,
+   "works": 21569.7,
+   "police": 9991.2,
+   "pension": 24359.7,
+   "other": 13524.2
+  },
+  "sub": {
+   "health": {
+    "med": 15596.5,
+    "fam": 1630.0
+   },
+   "welfare": {
+    "socsec": 27977.7,
+    "scst": 4465.8,
+    "nutrition": 1798.1,
+    "relief": 1626.6
+   },
+   "farm": {
+    "agri": 16370.8,
+    "irrig": 1465.2
+   },
+   "places": {
+    "rural": 13201.0,
+    "urban": 9122.9,
+    "housing": 315.6
+   },
+   "other": {
+    "admin": 2902.4,
+    "organs": 2287.8,
+    "tax": 1509.8,
+    "industry": 391.8,
+    "transport": 1818.3,
+    "local": 721.3,
+    "rest": 3892.7
+   }
+  },
+  "src": {
+   "gst": 40899.6,
+   "sales": 11810.8,
+   "excise": 17907.6,
+   "stamp": 6497.4,
+   "othertax": 12870.1,
+   "fees": 3238.1,
+   "central": 84971.8,
+   "grants": 22072.2,
+   "borrow": 55449.1
+  },
+  "literacy": 82.6,
+  "imr": 16,
+  "debt": 39.7
+ },
+ {
+  "name": "Jammu & Kashmir",
+  "pop": 13660,
+  "total": 78721.8,
+  "cr": {
+   "education": 12853.2,
+   "health": 5558.4,
+   "water": 2324.2,
+   "welfare": 2407.2,
+   "interest": 9925.0,
+   "farm": 3953.1,
+   "power": 6290.9,
+   "places": 1852.7,
+   "works": 10033.8,
+   "police": 8396.5,
+   "pension": 10298.0,
+   "other": 4828.7
+  },
+  "sub": {
+   "health": {
+    "med": 5127.8,
+    "fam": 430.6
+   },
+   "welfare": {
+    "socsec": 1353.3,
+    "scst": 49.3,
+    "nutrition": 693.9,
+    "relief": 310.7
+   },
+   "farm": {
+    "agri": 3335.9,
+    "irrig": 617.2
+   },
+   "places": {
+    "rural": 597.5,
+    "urban": 1182.8,
+    "housing": 72.4
+   },
+   "other": {
+    "admin": 2297.7,
+    "organs": 542.5,
+    "tax": 463.7,
+    "industry": 382.6,
+    "transport": 452.1,
+    "local": 0.0,
+    "rest": 690.1
+   }
+  },
+  "src": {
+   "gst": 8064.1,
+   "sales": 1631.2,
+   "excise": 2490.3,
+   "stamp": 677.5,
+   "othertax": 1040.1,
+   "fees": 6430.3,
+   "central": 0.0,
+   "grants": 49774.1,
+   "borrow": 8614.1
+  },
+  "literacy": 82.0,
+  "imr": 14,
+  "debt": 33.4
+ },
+ {
+  "name": "Delhi",
+  "pop": 21588,
+  "total": 60830.2,
+  "cr": {
+   "education": 14689.7,
+   "health": 7555.3,
+   "water": 3472.9,
+   "welfare": 4025.9,
+   "interest": 3094.3,
+   "farm": 413.8,
+   "power": 3271.5,
+   "places": 1488.4,
+   "works": 7244.5,
+   "police": 106.3,
+   "pension": 3.7,
+   "other": 15463.9
+  },
+  "sub": {
+   "health": {
+    "med": 7448.1,
+    "fam": 107.2
+   },
+   "welfare": {
+    "socsec": 3783.3,
+    "scst": 83.8,
+    "nutrition": 0.0,
+    "relief": 158.8
+   },
+   "farm": {
+    "agri": 161.6,
+    "irrig": 252.2
+   },
+   "places": {
+    "rural": 15.3,
+    "urban": 1294.5,
+    "housing": 178.7
+   },
+   "other": {
+    "admin": 1835.3,
+    "organs": 1779.3,
+    "tax": 327.3,
+    "industry": 30.4,
+    "transport": 5744.7,
+    "local": 5219.2,
+    "rest": 527.7
+   }
+  },
+  "src": {
+   "gst": 31570.7,
+   "sales": 6551.3,
+   "excise": 5164.1,
+   "stamp": 7152.3,
+   "othertax": 3242.4,
+   "fees": 1023.9,
+   "central": 0.0,
+   "grants": 2093.1,
+   "borrow": 4032.4
+  },
+  "literacy": 86.9,
+  "imr": 11,
+  "debt": 1.1
+ },
+ {
+  "name": "Puducherry",
+  "pop": 1667,
+  "total": 10505.7,
+  "cr": {
+   "education": 1270.6,
+   "health": 891.1,
+   "water": 190.6,
+   "welfare": 1031.0,
+   "interest": 767.1,
+   "farm": 583.8,
+   "power": 2214.2,
+   "places": 558.6,
+   "works": 332.5,
+   "police": 327.2,
+   "pension": 1430.6,
+   "other": 908.5
+  },
+  "sub": {
+   "health": {
+    "med": 873.8,
+    "fam": 17.3
+   },
+   "welfare": {
+    "socsec": 774.0,
+    "scst": 201.9,
+    "nutrition": 42.9,
+    "relief": 12.3
+   },
+   "farm": {
+    "agri": 554.2,
+    "irrig": 29.6
+   },
+   "places": {
+    "rural": 72.5,
+    "urban": 422.9,
+    "housing": 63.3
+   },
+   "other": {
+    "admin": 337.7,
+    "organs": 90.5,
+    "tax": 75.6,
+    "industry": 80.9,
+    "transport": 75.3,
+    "local": 0.0,
+    "rest": 248.6
+   }
+  },
+  "src": {
+   "gst": 1373.8,
+   "sales": 754.5,
+   "excise": 1487.7,
+   "stamp": 132.5,
+   "othertax": 159.8,
+   "fees": 2535.0,
+   "central": 0.0,
+   "grants": 3599.0,
+   "borrow": 463.3
+  },
+  "literacy": 92.7,
+  "imr": 7,
+  "debt": 25.8
+ }
+]
